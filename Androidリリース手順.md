@@ -20,3 +20,24 @@ https://developer.android.com/studio/publish/app-signing?hl=ja#app-signing-googl
 
 4. play consoleからaabファイルをアップロードする
 ![image](https://github.com/user-attachments/assets/c2b1d5e2-a22a-4e57-82ca-ea6db965f5dd)
+
+## keystoreファイル再登録手順
+- play consoleに登録済のkeystoreファイル、パスワードを紛失してしまった場合は再度登録する必要がある
+- keystoreファイル承認までには2日程度かかる
+1. keystoreファイルの作成
+```
+keytool -genkey -v \
+    -keystore ./keystore/subsim.keystore \
+    -storepass [パスワード] \
+    -alias upload \
+    -keypass [パスワード] \
+    -keyalg RSA \
+    -validity 36500
+```
+2. pemファイルの作成
+```
+keytool -export -rfc -keystore ./keystore/subsim.keystore -alias upload -file ./keystore/upload_certificate.pem
+```
+3. play consoleよりpemファイルをアップロードする
+- play console -> テストとリリース > 設定 -> アプリの署名
+![image](https://github.com/user-attachments/assets/0c7fb8c7-442b-4ea9-bc8a-a90b1d475a2c)
