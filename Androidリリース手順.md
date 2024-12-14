@@ -12,8 +12,8 @@ cd ./platform/android
 
 3. AndroidStudioでプロジェクトを開き、著名を行う
 - 1. Build -> Generate Signed ...
-- 2. keystoreファイルを選択し署名を行う
-※play consoleに登録済のkeystoreで署名しないとaabアップロード時に弾かれる、  
+- 2. keystoreファイルを選択し署名を行う  
+※play consoleに登録済のkeystoreで署名しないとaabアップロード時に弾かれる  
 前回利用したkeystoreファイル、パスワードを紛失してしまった場合はキーストアを再度登録する必要がある  
 https://developer.android.com/studio/publish/app-signing?hl=ja#app-signing-google-play
 ![image](https://github.com/user-attachments/assets/17d54c19-69e8-4f98-abb3-2cd838991268)
