@@ -39,5 +39,4 @@ keytool -genkey -v \
 keytool -export -rfc -keystore ./keystore/subsim.keystore -alias upload -file ./keystore/upload_certificate.pem
 ```
 3. play consoleよりpemファイルをアップロードする
-- play console -> テストとリリース > 設定 -> アプリの署名
-![image](https://github.com/user-attachments/assets/0c7fb8c7-442b-4ea9-bc8a-a90b1d475a2c)
+- play console -> テストとリリース > 設定 -> アプリの署名 -> アップロード鍵のリセットのリクエスト
