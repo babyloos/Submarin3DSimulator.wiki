@@ -5,7 +5,7 @@ cordova build android --release
 ```
 2. gradleでビルドできることを確認する
 ```
-cd ./platform/android
+cd ./platforms/android
 ./gradlew build
 ```
 ※ビルドできない場合はJava等のバージョンを確認
